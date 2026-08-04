@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3.0 — 2026-08-04
+
+**Added `figure-audit`** — decides whether an article should get a figure at
+all: `additive`, `performative`, or `none`, against a five-type taxonomy where
+each type carries a hard entry requirement.
+
+It ran 9 times as a hand-written prompt during the shane.logsdon.io v3 work
+(2026-08). The rubric is the reason this is a skill rather than a saved
+prompt — the five types, their entry requirements, the one-figure limit, and
+the "prefer none" default are a standard, and a standard retyped from memory
+drifts lenient. The default is rejection: most articles should get no figure.
+
 ## 0.2.0 — 2026-08-04
 
 **Removed 7 streaming and speaking artifact generators:**

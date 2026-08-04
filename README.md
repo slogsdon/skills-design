@@ -2,7 +2,7 @@
 
 # skills-design
 
-Brand-agnostic design system and artifact generators for Claude Code, plus PDF and HTML-to-PNG export utilities. 18 skills total.
+Brand-agnostic design system and artifact generators for Claude Code, plus a figure-worth audit and PDF and HTML-to-PNG export utilities. 19 skills total.
 
 Install via the [slogsdon-claude-code-config marketplace](https://github.com/slogsdon/claude-code-config).
 
@@ -11,6 +11,7 @@ Install via the [slogsdon-claude-code-config marketplace](https://github.com/slo
 - **design-plan** — Design planning and briefing
 - **design-system** — Design system tokens and components
 - **design-ui-components** — UI component design
+- **figure-audit** — Decides whether an article should get a figure at all (additive / performative / none)
 - **design-blog-hero** — Blog hero image generator
 - **design-business-card** — Business card design
 - **design-carousel-slide** — Carousel slide generator
