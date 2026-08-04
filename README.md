@@ -2,12 +2,15 @@
 
 # skills-design
 
-Brand-agnostic design system and 22 artifact generators for Claude Code, plus an HTML-to-PNG export utility. 23 skills total.
+Brand-agnostic design system and artifact generators for Claude Code, plus PDF and HTML-to-PNG export utilities. 18 skills total.
 
 Install via the [slogsdon-claude-code-config marketplace](https://github.com/slogsdon/claude-code-config).
 
 ## Skills
 
+- **design-plan** — Design planning and briefing
+- **design-system** — Design system tokens and components
+- **design-ui-components** — UI component design
 - **design-blog-hero** — Blog hero image generator
 - **design-business-card** — Business card design
 - **design-carousel-slide** — Carousel slide generator
@@ -16,21 +19,17 @@ Install via the [slogsdon-claude-code-config marketplace](https://github.com/slo
 - **design-link-in-bio** — Link-in-bio page design
 - **design-linkedin-post** — LinkedIn post design
 - **design-newsletter-header** — Newsletter header design
-- **design-obs-alert-overlay** — OBS alert overlay design
-- **design-obs-scene-pack** — OBS scene pack design
-- **design-plan** — Design planning and briefing
-- **design-podcast-cover** — Podcast cover art design
 - **design-quote-card** — Quote card design
-- **design-speaker-bio-card** — Speaker bio card design
-- **design-stream-overlay** — Stream overlay design
-- **design-system** — Design system tokens and components
-- **design-talk-slide** — Talk/presentation slide design
-- **design-twitch-panels** — Twitch panel design
 - **design-twitter-card** — Twitter card design
-- **design-ui-components** — UI component design
 - **design-youtube-channel-art** — YouTube channel art design
 - **design-youtube-thumbnail** — YouTube thumbnail design
+- **pdf-html** — HTML to PDF export
+- **pdf-paginated** — Paginated PDF generation
 - **screenshot-html** — Export HTML artifacts as PNG screenshots
+
+Seven streaming and speaking generators (OBS, Twitch, stream overlay, podcast
+cover, talk slide, speaker bio card) were removed in 0.2.0 — see
+[CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
