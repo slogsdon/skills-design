@@ -183,7 +183,7 @@ EXPORT NOTES:
 - [ ] Wider canvas treatment is INTENTIONAL negative space — not duplicated content, not random decoration
 - [ ] Safe-zone outline indicator (the dashed `::after`) is present in the file but commented out / `display:none` for final export
 - [ ] Architecture archetype documented and applied consistently to both canvases
-- [ ] **Read `../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 1 (no decorative orbs / patterns / icons), 2 (no italics-emphasis OR single-word color emphasis as default), and 4 (architecture must reach inner blocks)
+- [ ] **Read `../../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 1 (no decorative orbs / patterns / icons), 2 (no italics-emphasis OR single-word color emphasis as default), and 4 (architecture must reach inner blocks)
 - [ ] Tagline is at most 10 words and ends in period
 
 > YouTube channel art at `./design/<brand-slug>/artifacts/youtube-channel-art-YYYY-MM-DD-<slug>.html`.
@@ -194,9 +194,9 @@ EXPORT NOTES:
 
 Governed by three shared canonical references — read them, do not restate them:
 
-- **`../design-anti-patterns.md`** — the hard floor. Wins every conflict.
-- **`../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
-- **`../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
+- **`../../design-anti-patterns.md`** — the hard floor. Wins every conflict.
+- **`../../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
+- **`../../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
 
 **Forbidden (fast scan — the references hold the full list):**
 
@@ -223,4 +223,4 @@ Governed by three shared canonical references — read them, do not restate them
 - **Wider bleed is intentional negative space.** Don't fill it with decoration to "use the space" — TV viewers should see committed cream surface or a subtle pattern, not panic-filled iconography.
 - **Pixel exactness on both canvases.**
 - **Token-pure.** Every visual value via `var(--*)` from tokens.css.
-- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../design-anti-patterns.md` (the hard floor — wins every conflict), `../design-principles.md` (the craft floor), and `../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list.
+- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list.
