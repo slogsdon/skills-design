@@ -1,7 +1,9 @@
 {
   "name": "skills-design",
-  "version": "0.3.0",
-  "description": "Brand-agnostic design system and artifact generators — figure-audit + 16 design templates (LinkedIn, Instagram, YouTube, blog hero, quote card, carousel, business card, landing page, PDF, etc.) + screenshot-html PNG export.",
-  "author": { "name": "Shane Logsdon" },
+  "version": "0.3.1",
+  "description": "Brand-agnostic design system and artifact generators \u2014 figure-audit + 16 design templates (LinkedIn, Instagram, YouTube, blog hero, quote card, carousel, business card, landing page, PDF, etc.) + screenshot-html PNG export.",
+  "author": {
+    "name": "Shane Logsdon"
+  },
   "license": "MIT"
 }
