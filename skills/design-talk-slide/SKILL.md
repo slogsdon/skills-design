@@ -188,7 +188,7 @@ Variation choices:
 - [ ] Title slide includes: talk title, speaker, venue/date
 - [ ] Content slide has structured headline + body region (not just one big block)
 - [ ] Section-divider slide uses display-xxl scale (144px) for the section title
-- [ ] **Read `../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 2 (no italics-emphasis on display titles), 4 (no top-metadata-row eyebrow disguise), 5 (no `EP. 01` / `Slide 01` cosplay markers), and 8 (no animations on static slides)
+- [ ] **Read `../../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 2 (no italics-emphasis on display titles), 4 (no top-metadata-row eyebrow disguise), 5 (no `EP. 01` / `Slide 01` cosplay markers), and 8 (no animations on static slides)
 - [ ] At most one type-accent (single word in `--color-accent`) across the 3 template slides
 - [ ] Speaker name placement consistent across title + folio slides
 
@@ -204,9 +204,9 @@ Variation choices:
 
 Governed by three shared canonical references — read them, do not restate them:
 
-- **`../design-anti-patterns.md`** — the hard floor. Wins every conflict.
-- **`../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
-- **`../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
+- **`../../design-anti-patterns.md`** — the hard floor. Wins every conflict.
+- **`../../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
+- **`../../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
 
 **Forbidden (fast scan — the references hold the full list):**
 
@@ -233,4 +233,4 @@ Governed by three shared canonical references — read them, do not restate them
 - **One file produces 3 slide types.** Don't bundle 10 content slides — produce the 3 templates and let the user duplicate as needed.
 - **Variation applies to all 3 slides.** Don't pick different color treatments per slide; the deck must read as a deck.
 - **No animations.** Static slides only. If the user wants motion, that's a different artifact (motion-frames skill, future).
-- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../design-anti-patterns.md` (the hard floor — wins every conflict), `../design-principles.md` (the craft floor), and `../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list. If you find a new tell in the output, add it there.
+- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list. If you find a new tell in the output, add it there.

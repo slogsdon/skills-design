@@ -117,7 +117,7 @@ For the masthead itself:
 
 - [ ] Canvas is exactly 600×200px
 - [ ] Architecture archetype documented AND differs from the most recent artifact in this brand
-- [ ] **Read `../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 2 (type emphasis) and 5 (no editorial-cosplay markers unless brand-earned)
+- [ ] **Read `../../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 2 (type emphasis) and 5 (no editorial-cosplay markers unless brand-earned)
 - [ ] Header text is at most 6 words; tagline is at most 6 words
 - [ ] Display type doesn't exceed ~48px (smaller canvas, smaller scale ceiling)
 
@@ -131,9 +131,9 @@ For the masthead itself:
 
 Governed by three shared canonical references — read them, do not restate them:
 
-- **`../design-anti-patterns.md`** — the hard floor. Wins every conflict.
-- **`../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
-- **`../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
+- **`../../design-anti-patterns.md`** — the hard floor. Wins every conflict.
+- **`../../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
+- **`../../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
 
 **Forbidden (fast scan — the references hold the full list):**
 
@@ -160,4 +160,4 @@ Governed by three shared canonical references — read them, do not restate them
 - **Word count discipline.** 6 words max for the masthead, 6 max for the tagline. Push back on the user if they exceed it.
 - **Token-pure.** Every visual value via `var(--*)` from the embedded tokens. Only literal pixel values allowed: `1px` for hairlines and the canvas dimensions.
 - **One masthead per file.** If the user wants alternates, make multiple files.
-- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../design-anti-patterns.md` (the hard floor — wins every conflict), `../design-principles.md` (the craft floor), and `../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list. If you find a new tell in the output, add it there.
+- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list. If you find a new tell in the output, add it there.

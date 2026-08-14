@@ -270,7 +270,7 @@ activateScene();
 - [ ] Cam / guest frames have `background: transparent` so the live video shows through
 - [ ] Brand chrome (mark, lower-thirds, top-bars) sits OVER backed cream surfaces with hairline borders so it stays legible against unknown video content
 - [ ] Variation choice consistent across all 3 scenes AND consistent with the brand's existing stream-overlay if one exists
-- [ ] **Read `../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 4 (no top-metadata-row eyebrow disguise across scenes), 5 (no editorial-cosplay markers), and 8 (no decorative animations on broadcast chrome)
+- [ ] **Read `../../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 4 (no top-metadata-row eyebrow disguise across scenes), 5 (no editorial-cosplay markers), and 8 (no decorative animations on broadcast chrome)
 - [ ] No animations of any kind (broadcast chrome should be still — animation belongs in alert overlays, not scene layouts)
 
 > OBS scene pack at `./design/<brand-slug>/artifacts/obs-scene-pack.html`.
@@ -283,9 +283,9 @@ activateScene();
 
 Governed by three shared canonical references — read them, do not restate them:
 
-- **`../design-anti-patterns.md`** — the hard floor. Wins every conflict.
-- **`../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
-- **`../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
+- **`../../design-anti-patterns.md`** — the hard floor. Wins every conflict.
+- **`../../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
+- **`../../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
 
 **Forbidden (fast scan — the references hold the full list):**
 
@@ -313,4 +313,4 @@ Governed by three shared canonical references — read them, do not restate them
 - **Backed cream surfaces for any text overlay.** Text on transparent over arbitrary video is unreadable; lower-thirds and top-bars need a 1px-bordered cream backing for legibility.
 - **No animations.** This pack is for steady broadcast layouts; alerts go in `obs-alert-overlay`.
 - **Token-pure.** Every visual value via `var(--*)` from tokens.css.
-- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../design-anti-patterns.md` (the hard floor — wins every conflict), `../design-principles.md` (the craft floor), and `../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list.
+- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list.

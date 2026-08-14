@@ -215,7 +215,7 @@ PRINT NOTES:
 - [ ] Title is sentence-case WITHOUT period (titles are labels, not sentences — distinct from headlines that DO end in period)
 - [ ] Back is wordmark-dominant — minimal text, mark earns the space
 - [ ] Architecture archetypes documented (front + back can differ; color relationship documented)
-- [ ] **Read `../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 1 (no decorative orbs / patterns; no stock photography), 2 (no italics-emphasis OR single-word color emphasis as default), 4 (no center-aligned hero with template — the front composition should be intentionally asymmetric or grid-anchored, not centered-template)
+- [ ] **Read `../../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 1 (no decorative orbs / patterns; no stock photography), 2 (no italics-emphasis OR single-word color emphasis as default), 4 (no center-aligned hero with template — the front composition should be intentionally asymmetric or grid-anchored, not centered-template)
 - [ ] No "Founder & CEO" / "Co-founder" titles appended with em-dash decoration — the title is what it is
 
 > Business card at `./design/<brand-slug>/artifacts/business-card-YYYY-MM-DD-<slug>.html`.
@@ -230,9 +230,9 @@ PRINT NOTES:
 
 Governed by three shared canonical references — read them, do not restate them:
 
-- **`../design-anti-patterns.md`** — the hard floor. Wins every conflict.
-- **`../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
-- **`../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
+- **`../../design-anti-patterns.md`** — the hard floor. Wins every conflict.
+- **`../../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
+- **`../../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
 
 **Forbidden (fast scan — the references hold the full list):**
 
@@ -260,4 +260,4 @@ Governed by three shared canonical references — read them, do not restate them
 - **Title without period.** Titles are labels (no period); names without label suffix; contact is monospace data.
 - **Print bleed documented in the file** so the user knows what to add when sending to a printer.
 - **Token-pure.** Every visual value via `var(--*)` from tokens.css.
-- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../design-anti-patterns.md` (the hard floor — wins every conflict), `../design-principles.md` (the craft floor), and `../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list.
+- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list.

@@ -142,7 +142,7 @@ If "no" to the first two, the title is too small or contrast too low. Bump scale
 - [ ] Architecture archetype documented AND differs from the most recent artifact in this brand
 - [ ] Title is at most 4 words
 - [ ] Display type at minimum 280px (typical: 360–480px)
-- [ ] **Read `../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 2 (no italics OR single-word color emphasis) and 5 (no editorial-cosplay markers)
+- [ ] **Read `../../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 2 (no italics OR single-word color emphasis) and 5 (no editorial-cosplay markers)
 - [ ] No more than 1 type family at icon scale; mono allowed only for tiny meta if at all
 - [ ] No accent color on a single punctuation mark (clever-AI tell)
 - [ ] Brand mark, if present, is unobtrusive — corner placement, max 24px font-size
@@ -157,9 +157,9 @@ If "no" to the first two, the title is too small or contrast too low. Bump scale
 
 Governed by three shared canonical references — read them, do not restate them:
 
-- **`../design-anti-patterns.md`** — the hard floor. Wins every conflict.
-- **`../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
-- **`../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
+- **`../../design-anti-patterns.md`** — the hard floor. Wins every conflict.
+- **`../../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
+- **`../../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
 
 **Forbidden (fast scan — the references hold the full list):**
 
@@ -185,4 +185,4 @@ Governed by three shared canonical references — read them, do not restate them
 - **Pixel exact.** 1500×1500, no flex.
 - **Token-pure.** Every value via `var(--*)` except `1px` for borders and the canvas pixel dimensions.
 - **Display scale floor: 280px.** Smaller doesn't survive icon-scale display.
-- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../design-anti-patterns.md` (the hard floor — wins every conflict), `../design-principles.md` (the craft floor), and `../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list. If you find a new tell in the output, add it there.
+- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list. If you find a new tell in the output, add it there.

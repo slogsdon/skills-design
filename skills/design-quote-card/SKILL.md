@@ -185,7 +185,7 @@ Variation choices:
 - [ ] **No quotation mark glyphs around the quote** (❝ ❞ " " — banned as decorative)
 - [ ] Layout is NOT center-anchored (unless the quote is a single short line and center is genuinely the right anchor)
 - [ ] Architecture archetype documented AND differs from the most recent quote card for this brand
-- [ ] **Read `../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 1 (no gradients behind text — text on solid surface only), 2 (no italics-emphasis OR single-word color emphasis as decoration), 4 (architecture must reach inner blocks), and 5 (no editorial-cosplay markers)
+- [ ] **Read `../../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 1 (no gradients behind text — text on solid surface only), 2 (no italics-emphasis OR single-word color emphasis as decoration), 4 (architecture must reach inner blocks), and 5 (no editorial-cosplay markers)
 - [ ] Type-accent (if used) is on the SUBJECT word of the quote, not a generic adjective
 - [ ] No attribution if the brand IS the speaker (avoid the "— Shane Logsdon" cliché on Shane's own quotes)
 - [ ] Story canvas respects IG chrome (top 270px / bottom 240px reserved padding for app UI)
@@ -201,9 +201,9 @@ Variation choices:
 
 Governed by three shared canonical references — read them, do not restate them:
 
-- **`../design-anti-patterns.md`** — the hard floor. Wins every conflict.
-- **`../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
-- **`../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
+- **`../../design-anti-patterns.md`** — the hard floor. Wins every conflict.
+- **`../../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
+- **`../../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
 
 **Forbidden (fast scan — the references hold the full list):**
 
@@ -231,4 +231,4 @@ Governed by three shared canonical references — read them, do not restate them
 - **Word count: 25 max.** Push back on the user if longer. Quote cards land at the speed of a single read.
 - **Pixel exactness on both canvases.**
 - **Token-pure.** Every visual value via `var(--*)` from tokens.css.
-- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../design-anti-patterns.md` (the hard floor — wins every conflict), `../design-principles.md` (the craft floor), and `../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list.
+- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list.

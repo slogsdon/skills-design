@@ -181,7 +181,7 @@ If "no" to the first two, the hook is too small or contrast too low. Bump font-s
 
 - [ ] Canvas is exactly 1280×720
 - [ ] Architecture archetype documented AND differs from the most recent artifact in this brand
-- [ ] **Read `../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 2 (type emphasis), 4 (no top-metadata-row disguised as eyebrow; vary mark placement), 5 (no `EP. 01` cosplay), and 8 (no animations).
+- [ ] **Read `../../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 2 (type emphasis), 4 (no top-metadata-row disguised as eyebrow; vary mark placement), 5 (no `EP. 01` cosplay), and 8 (no animations).
 - [ ] Hook text is at minimum 140px (typical: 160–280px); no more than 4 words in the hook
 - [ ] No face, no arrow, no red circle, no thumbnail-clickbait clichés (YouTube-specific)
 - [ ] Brand mark, if present, is unobtrusive (corner, eyebrow style, opacity ~0.7) — or absent entirely
@@ -198,9 +198,9 @@ If "no" to the first two, the hook is too small or contrast too low. Bump font-s
 
 Governed by three shared canonical references — read them, do not restate them:
 
-- **`../design-anti-patterns.md`** — the hard floor. Wins every conflict.
-- **`../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
-- **`../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
+- **`../../design-anti-patterns.md`** — the hard floor. Wins every conflict.
+- **`../../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
+- **`../../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
 
 **Forbidden (fast scan — the references hold the full list):**
 
@@ -227,4 +227,4 @@ Governed by three shared canonical references — read them, do not restate them
 - **Pixel exact.** 1280×720, no flex.
 - **Token-pure.** Every value via `var(--*)` except `1px` borders and the canvas pixel dimensions.
 - **Brand mark stays small or absent.** If present, max 18px font-size, corner placement.
-- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../design-anti-patterns.md` (the hard floor — wins every conflict), `../design-principles.md` (the craft floor), and `../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list. If you find a new tell in the output, add it there.
+- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list. If you find a new tell in the output, add it there.

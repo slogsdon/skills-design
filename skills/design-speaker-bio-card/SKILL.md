@@ -241,7 +241,7 @@ Variation choices:
 - [ ] Headshot placeholder uses speaker's initials (not a generic "U" or icon); circular, brand-toned (ink bg, cream text)
 - [ ] Talk title (if present) gets prominent placement on the main card with optional accent on the subject word
 - [ ] Architecture archetype documented and applied consistently to both cards
-- [ ] **Read `../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 1 (no stock-photo cliches; no decorative orbs), 2 (no italics-emphasis OR single-word color emphasis as default), and 5 (no editorial-cosplay markers — "SPEAKER" badges, "FEATURED" eyebrows are tells)
+- [ ] **Read `../../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 1 (no stock-photo cliches; no decorative orbs), 2 (no italics-emphasis OR single-word color emphasis as default), and 5 (no editorial-cosplay markers — "SPEAKER" badges, "FEATURED" eyebrows are tells)
 - [ ] No "Speaker · 2026" / "Featured Speaker" decoration — the card IS the speaker info; framing it with extra labels reads as AI cosplay
 
 > Speaker bio card at `./design/<brand-slug>/artifacts/speaker-bio-card-YYYY-MM-DD-<slug>.html`.
@@ -255,9 +255,9 @@ Variation choices:
 
 Governed by three shared canonical references — read them, do not restate them:
 
-- **`../design-anti-patterns.md`** — the hard floor. Wins every conflict.
-- **`../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
-- **`../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
+- **`../../design-anti-patterns.md`** — the hard floor. Wins every conflict.
+- **`../../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
+- **`../../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
 
 **Forbidden (fast scan — the references hold the full list):**
 
@@ -284,4 +284,4 @@ Governed by three shared canonical references — read them, do not restate them
 - **Talk title is the second-most-important element** when provided. Sized prominently, may carry one type-accent word.
 - **No "Featured Speaker" badges or decorative eyebrows.** The card stands as itself.
 - **Token-pure.** Every visual value via `var(--*)` from tokens.css.
-- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../design-anti-patterns.md` (the hard floor — wins every conflict), `../design-principles.md` (the craft floor), and `../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list.
+- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list.

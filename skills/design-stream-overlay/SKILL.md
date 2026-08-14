@@ -62,7 +62,7 @@ Unlike single-artifact skills, the overlay must be visually consistent across sc
 - **Brand mark placement**: `top-left` | `bottom-right` | `top-bar` | `corner-mark` | `none` (rely on the streamer's voice + camera, not a chrome mark)
 
 **Anti-tell guardrails** (apply across all scenes):
-- Read `../design-anti-patterns.md` and verify scene chrome violates none of its rules. Pay special attention to sections 5 (editorial cosplay markers — no `§ 01`, `EP. 01`, `Episode`), 4 (no top-metadata-row eyebrow disguises across scenes), and 8 (animations — at most ONE functional animation across all scenes; a pulsing dot AND a blinking cursor counts as two).
+- Read `../../design-anti-patterns.md` and verify scene chrome violates none of its rules. Pay special attention to sections 5 (editorial cosplay markers — no `§ 01`, `EP. 01`, `Episode`), 4 (no top-metadata-row eyebrow disguises across scenes), and 8 (animations — at most ONE functional animation across all scenes; a pulsing dot AND a blinking cursor counts as two).
 - The pause-scene headline should be a real claim, not a template default ("Starting Soon."/"Right back."/"Thanks for watching." are placeholders — substitute with something brand-voiced if the user supplies a tone).
 
 ### 4. Generate the HTML
@@ -287,9 +287,9 @@ After writing the file, give the user a copy-paste setup block:
 
 Governed by three shared canonical references — read them, do not restate them:
 
-- **`../design-anti-patterns.md`** — the hard floor. Wins every conflict.
-- **`../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
-- **`../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
+- **`../../design-anti-patterns.md`** — the hard floor. Wins every conflict.
+- **`../../design-principles.md`** — the craft floor (typographic hierarchy, spatial rhythm, color theory, layout logic, visual tension).
+- **`../../design-variation-sop.md`** — the named-aesthetic roster + the procedure for varying every invocation.
 
 **Forbidden (fast scan — the references hold the full list):**
 
@@ -316,4 +316,4 @@ Governed by three shared canonical references — read them, do not restate them
 - **At most one functional animation across all scenes.** A pulsing status dot OR a blinking cursor — never both. Decorative motion is forbidden.
 - **Token-pure.** Same rules as other platform skills.
 - **Webcam frame respects user-chosen position and size.** Default bottom-right 480×270; honor any other choice.
-- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../design-anti-patterns.md` (the hard floor — wins every conflict), `../design-principles.md` (the craft floor), and `../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list. If you find a new tell in the output, add it there.
+- **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list. If you find a new tell in the output, add it there.
