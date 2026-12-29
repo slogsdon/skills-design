@@ -11,7 +11,7 @@ Install via the [slogsdon-claude-code-config marketplace](https://github.com/slo
 - **design-plan** — Design planning and briefing
 - **design-system** — Design system tokens and components
 - **design-ui-components** — UI component design
-- **unslop-ui** — Finds and removes AI tells in product UI: 20 rules, a source scan and a two-pass critique
+- **unslop-ui** — Finds and removes AI tells in product UI: 50 rules, a source scan and a two-pass critique
 - **figure-audit** — Decides whether an article should get a figure at all (additive / performative / none)
 - **design-blog-hero** — Blog hero image generator
 - **design-business-card** — Business card design
