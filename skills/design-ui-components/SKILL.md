@@ -36,6 +36,8 @@ If either is missing, stop and tell the user to run `/design-system <brand-slug>
 
 For each component category below, pick ONE primary variation that fits the brand's visual direction. Show the alternates in the library too, but mark the primary explicitly so platform skills know which to default to.
 
+**Opt-in variants.** Some variants below are marked *Opt-in*. They read as AI defaults when nobody chose them. Leave them out of the library entirely unless the brand's `DESIGN.md` or `DESIGN-PLAN.md` asks for that variant by name. A variant that appears in the library gets used, so do not include one as an alternate "just in case". An opt-in variant is `PRIMARY` only if the brand file says so.
+
 ### 3. Generate components.html
 
 Use this structure. Each component section follows: heading → rendered preview → expandable HTML snippet.
@@ -67,8 +69,7 @@ body { background: var(--color-surface-muted); color: var(--color-ink); margin: 
 <body>
 <main class="library">
   <header style="margin-bottom: var(--space-3xl);">
-    <span class="t-eyebrow">COMPONENT LIBRARY · v1</span>
-    <h1 class="t-display-lg" style="margin: var(--space-sm) 0 var(--space-xs);"><Brand Name></h1>
+    <h1 class="t-display-lg" style="margin: 0 0 var(--space-xs);"><Brand Name> component library</h1>
     <p class="t-body-lg" style="color: var(--color-ink-soft); margin: 0;">Reusable atoms for platform artifacts. Every component is composed from tokens.css — no magic numbers.</p>
   </header>
 
@@ -83,7 +84,9 @@ body { background: var(--color-surface-muted); color: var(--color-ink); margin: 
 Order matters — group by atomic level (smallest first).
 
 #### a. Eyebrows
-Mono uppercase tracked label. Variations: with hairline beside, with index number ("01 / "), with date prefix.
+Mono uppercase tracked label. Variations: with hairline beside, with date prefix.
+
+*Opt-in:* with index number ("01 / "). Only for a real numbered series.
 
 **Critical:** eyebrows are a tell when overused. They appear by default on a lot of AI-generated layouts and that's exactly the problem. Mark this category in the library as `OPTIONAL — apply only when the artifact genuinely needs category/section anchoring`. Never include the eyebrow in default scaffolds for platform skills; let the platform skill decide whether to invoke it per-artifact.
 
@@ -96,13 +99,17 @@ Render each type level from `DESIGN.md` once with the same string ("Build someth
 #### d. Buttons
 - Primary (filled, ink-on-surface or surface-on-ink depending on direction)
 - Secondary (outline)
-- Tertiary (text-only with arrow suffix)
+- Tertiary (text-only, underlined)
 - Ghost (icon-only square)
 
 Each in 3 sizes (sm, md, lg). Show hover state via `:hover` rules.
 
+*Opt-in:* tertiary with arrow suffix. This covers buttons and calls to action, not the outward arrow on a link to another site.
+
 #### e. Badges / tags
-Small inline labels. Variations: solid, outline, dot-prefixed, with count ("New · 3").
+Small inline labels. Variations: solid, outline, dot-prefixed, with count ("New 3", the count set apart by spacing or weight).
+
+*Opt-in:* count joined by a separator character ("New · 3").
 
 #### f. Cards
 - Plain card (padding + surface + border)
@@ -129,7 +136,7 @@ Use a thin left rule, NOT a colored background fill (that's a cliché). Icon opt
 Big number (`display-xl` or larger via `clamp()`) + small label. The unit (%, ×, etc.) sits at half the number's size for visual hierarchy.
 
 #### k. List items
-- Numbered (with eyebrow-styled index)
+- Numbered (with eyebrow-styled index), for items that happen in order. Never the primary; a list of benefits is not a sequence.
 - Bulleted (with custom marker — never a generic disc, use `—` or `›` or a hairline)
 - Definition list (term in eyebrow, def in body)
 
@@ -165,5 +172,6 @@ After writing the file:
 - **Token-pure.** Every color, font, spacing, and radius value must come from `var(--*)`. No literal hex codes or px values in component CSS except `1px` for borders.
 - **Self-contained.** The file works opened directly in a browser — no build step, no JS framework, no external CSS beyond Google Fonts.
 - **No JS for visuals.** Components are pure HTML+CSS. JS is allowed only for the `<details>` snippets being expandable (which is native HTML, no JS needed).
+- **Opt-in means absent.** Before handing off, check the library for arrow-suffix buttons, "01 / " eyebrows and separator-joined counts. Remove any the brand file did not ask for.
 - **Variation discipline.** For each category, pick ONE primary that fits the brand's visual direction. Showing 4 button styles is fine; designating none as primary leaves platform skills guessing.
 - **Anti-pattern compliance.** Read the three shared canonical references before building the library: `../../design-anti-patterns.md` (hard floor — wins all conflicts), `../../design-principles.md` (craft floor), `../../design-variation-sop.md` (direction roster). Components must violate none of the anti-pattern rules. Especially: no center-aligned hero template, no drop shadows on text, no filled-background callouts (left rule + color hint instead), no emoji icons, no `/Brand` slash mark, **no single global border-radius on every atom** (radius is role-specific — a button, card, image, and input do not share one corner; principles §1/§4), no indigo/violet default accent, no Inter/Roboto/system primary family.
