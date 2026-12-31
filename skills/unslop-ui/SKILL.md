@@ -17,7 +17,7 @@ Make a generated interface read as if someone decided every element on it. Most 
 
 **Left rules:** the shared file allows a thin left rule on callouts in body content. That stands. Rule 24 covers rows, cards and list items.
 
-**Component library:** `design-ui-components` offers a text button with an arrow suffix, numbered eyebrows and dot-separated badges for brand artifacts. Do not use those on product screens unless `DESIGN.md` asks for them (rules 2, 8, 9, 10).
+**Component library:** if the brand's `components.html` contains arrow-suffix buttons, numbered eyebrows or separator-joined badges, keep them off product screens unless `DESIGN.md` asks for them there (rules 2, 8, 9, 10).
 
 ## Rules
 
