@@ -60,6 +60,7 @@ The default AI-emphasis move is to italicize one word in a headline. The cousin 
 - No signal colors (ok-green, warn-amber, crit-red) used outside their semantic role. Green is "ok"; never "brand color" by default.
 - No "accent color on a single punctuation mark" (period, em-dash, slash). Clever the first time, AI-tell after that.
 - No "warm cream + dark ink + oxblood accent" specifically (Hollow's choice is now its own pattern; if a NEW brand goes this route, justify why and execute differently).
+- **No cream page + serif headline + rust or terracotta accent as the default.** It is the warm successor to the purple gradient: unrelated brands all land on it. Take surface, type and accent from the subject. Allowed when `DESIGN-PLAN.md` names that palette on purpose.
 - No "dark surface + green-accent + amber/red signals" specifically (Tail's choice; same justification rule).
 - **No evenly-distributed palette.** Dominant colors with sharp accents outperform timid, evenly-weighted palettes (Anthropic's own frontend-aesthetics guidance). One hue owns the large surfaces; the accent is small, saturated, and rare. If you can't point to the single dominant and the single accent, the palette is slop.
 - No indigo/violet primary (cross-listed from §1 — it is a color rule as much as a universal one).
@@ -73,7 +74,9 @@ The most common second-iteration failure: the OUTER architecture is novel (`inve
 - **No "top metadata row" disguised as functional context.** Mono-caps row at the top with category · date · version IS an eyebrow. Counts toward the eyebrow restriction. If you remove eyebrows but add a top mono-row, you haven't removed the chrome.
 - **No "brand mark always lives in lower-right."** Vary placement across artifacts in a brand. Lower-right · upper-left · embedded in copy · absent. If 3 artifacts in a brand all have the mark in the lower-right, the system has collapsed.
 - **No bento-grid layouts by default.** Bento grids became their own 2024-era cliché.
-- **No three-up icon-card feature grid as the default content section** — three boxes, each an icon in a circle/rounded-square above a bold label and two lines of body, uniform padding and radius across all three. This is the statistical median of every scraped Tailwind tutorial and the loudest layout tell. Feature/benefit content uses a non-card structure (numbered text blocks, a definition list, an asymmetric editorial run) unless the brand has a stated reason for cards.
+- **No three-up icon-card feature grid as the default content section** — three boxes, each an icon in a circle/rounded-square above a bold label and two lines of body, uniform padding and radius across all three. This is the statistical median of every scraped Tailwind tutorial and the loudest layout tell. Feature/benefit content uses a non-card structure (plain name-and-description blocks, a definition list, an asymmetric editorial run) unless the brand has a stated reason for cards.
+- **No numbers on things that are not in order.** 01 / 02 / 03 beside features, benefits, links or services is decoration. Swap two items: if nothing breaks, they are not steps. Real sequences, slide folios and real series numbers keep theirs.
+- **No separator characters stringing facts together** ("Topic · Date · 7 min read", "City | Role"). Give each fact its own position and let spacing separate them.
 - **No "hero → three cards → CTA band" page skeleton** as the reflexive page architecture. If the page's bones match the median tutorial, the architecture has collapsed regardless of how the surface is styled.
 
 ## 5. Editorial cosplay — wrong genre tells
@@ -117,6 +120,7 @@ The generic-CTA tell is as strong as the purple tell. A value-free button label 
 
 - No "Get Started", "Get started for free", "Learn More", "Sign Up", "Try it now", "Read More", "Discover More", "Explore" as the primary action. These name no action and carry no value.
 - The CTA names the actual next step and what the reader gets: "Read the 4-minute teardown", "See the December numbers", "Install the CLI", "Watch the 90-second demo". Specific verb + specific object.
+- No arrow after a call to action ("Read the teardown →"). The label already names the action. An arrow is for a row that opens something or a link that leaves the site.
 - No two-CTA hero (a filled primary next to a ghost "Learn more"). One action per surface — the accent earns its place on exactly one.
 - Authenticity over generic everywhere copy appears: real datelines (not "today"), the brand's actual voice (not aspirational filler like "Build the future" / "for the modern team"), concrete nouns over category abstractions.
 

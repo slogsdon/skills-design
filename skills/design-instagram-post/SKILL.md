@@ -128,13 +128,6 @@ html, body { margin: 0; padding: 0; background: #2a2a2a; min-height: 100vh; disp
   */
 }
 
-.eyebrow {
-  font: var(--type-label-caps-weight) var(--type-label-caps-size)/var(--type-label-caps-leading) var(--type-label-caps-family);
-  letter-spacing: var(--type-label-caps-tracking);
-  text-transform: uppercase;
-  color: var(--color-ink-soft);
-}
-
 .headline {
   font-family: var(--type-display-xl-family);
   font-weight: var(--type-display-xl-weight);
@@ -154,16 +147,10 @@ html, body { margin: 0; padding: 0; background: #2a2a2a; min-height: 100vh; disp
   margin: var(--space-lg) 0 0;
 }
 
-.footer {
+.signature {
   margin-top: auto;
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  border-top: 1px solid var(--color-rule);
-  padding-top: var(--space-md);
-  font: var(--type-label-caps-weight) var(--type-label-caps-size)/var(--type-label-caps-leading) var(--type-label-caps-family);
-  letter-spacing: var(--type-label-caps-tracking);
-  text-transform: uppercase;
+  font-family: var(--type-body-md-family);
+  font-size: var(--type-body-md-size);
   color: var(--color-ink-soft);
 }
 
@@ -180,16 +167,13 @@ Variation choices:
   composition: <picked>
 -->
 <article class="canvas canvas--<mode>">
+  <!-- This is the base for every archetype except `chrome-led`, the only one that adds an eyebrow and a footer row.
+       Omit the signature when the archetype has no chrome, and vary where it sits between artifacts. -->
   <header>
-    <span class="eyebrow"><eyebrow text></span>
     <h1 class="headline"><headline></h1>
     <!-- optional supporting line -->
   </header>
-  <footer class="footer">
-    <span><Brand mark or @handle></span>
-    <span><YYYY.MM.DD></span>
-    <span><optional CTA or topic tag></span>
-  </footer>
+  <p class="signature"><Brand mark or @handle></p>
 </article>
 </body>
 </html>
@@ -205,7 +189,7 @@ Instagram caption rules:
   - **insight**: claim → reasoning → question to invite comments
   - **story**: scene → tension → takeaway
   - **announcement**: what's new → why it matters → where to find it
-  - **carousel-intro**: hook + "(swipe →)" pointing to subsequent slides
+  - **carousel-intro**: hook + "(swipe)" pointing to subsequent slides
   - **reel-cover**: 1-line hook for the cover frame; full caption goes elsewhere
 
 Append in HTML comment:

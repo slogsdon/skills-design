@@ -46,9 +46,9 @@ If present, read it. If absent, ask the user 3 quick questions (visual direction
 
 Translate the plan's strategic decisions into specific token values. Use these heuristics by visual direction:
 
-**editorial** → display serif (Fraunces, Playfair Display, Crimson Pro, Newsreader), restrained sans body (Söhne, Public Sans, IBM Plex Sans), mono accents (JetBrains Mono, Berkeley Mono); warm neutral surface (#fbfaf9-ish, not pure white); single ink color near-black; one accent used sparingly; generous letter-spacing on small uppercase labels (0.18em+); hairline rules over heavy borders; small radius (0–4px).
+**editorial** → display serif (Fraunces, Playfair Display, Crimson Pro, Newsreader), restrained sans body (Söhne, Public Sans, IBM Plex Sans), mono accents (JetBrains Mono, Berkeley Mono); paper surface taken from the subject, not cream by reflex (anti-patterns §3); single ink color near-black; one accent used sparingly; generous letter-spacing on small uppercase labels (0.18em+); hairline rules over heavy borders; small radius (0–4px).
 
-**technical** → mono-dominant or sans-only (IBM Plex, Source Sans 3, JetBrains Mono); cool neutrals or high-contrast; small radius (0–2px); compact density; single signal accent (often a saturated green or amber); grid-paper texture allowed; eyebrow labels mandatory.
+**technical** → mono-dominant or sans-only (IBM Plex, Source Sans 3, JetBrains Mono); cool neutrals or high-contrast; small radius (0–2px); compact density; single signal accent (often a saturated green or amber); no grid-paper texture; mono labels on data, units and axes, not as eyebrows.
 
 **bold** → heavy display sans (Clash Display, Cabinet Grotesk, Satoshi, Söhne Breit, Roobert) at 800–900 against 100–200 body, high-saturation palette, sharp contrast, large radius (8–16px) or zero radius (no middle), unapologetic 4×+ scale jumps.
 
@@ -198,7 +198,7 @@ Variation choices:
 
 ## Typography
 
-<Prose: explain the type pairing logic, where each level is used, why these families. Mention specific feature settings if any (e.g. "ss01" for Inter alternates, "cv11" for single-story g).>
+<Prose: explain the type pairing logic, where each level is used, why these families. Mention specific feature settings if any (e.g. "tnum" for tabular figures, "onum" for old-style figures).>
 
 ## Layout
 
@@ -279,12 +279,12 @@ Write to `./design/<brand-slug>/tokens.css`:
 
 A single self-contained HTML page proving every token in context. Structure:
 
-1. **Header** — brand name in `display-xl`, tagline in `body-lg`, eyebrow label "DESIGN SYSTEM v1"
+1. **Header** — brand name in `display-xl`, tagline in `body-lg`, no eyebrow
 2. **Color palette** — every color token as a 120×120 swatch with the token name and hex
 3. **Type scale** — every type level rendered with sample text ("The quick brown fox jumps over the lazy dog — 0123456789")
 4. **Spacing scale** — every spacing token as a labeled bar (4px tall, width = the token value)
 5. **Radii** — every radius token as a 64×64 filled square showing the corner shape
-6. **Component preview** — primary button, secondary button, card, badge, hairline divider, eyebrow label
+6. **Component preview** — primary button, secondary button, card, badge, hairline divider, caps label on a data value
 
 The showcase MUST embed `tokens.css` via inline `<style>` so the file is portable.
 

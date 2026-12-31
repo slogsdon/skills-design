@@ -21,7 +21,7 @@ YouTube renders the same banner asset at vastly different aspect ratios across d
 
 - **Required:** brand slug, channel name (or wordmark text)
 - **Required:** tagline (1 line, max ~10 words; sentence-case ending in period per brand voice)
-- **Optional:** category labels (e.g. "field notes · payments · platforms"), social handle for footer
+- **Optional:** category labels (e.g. "field notes", "payments", "platforms"), social handle for footer
 - **Optional:** secondary cue (e.g. upload schedule "new every Tuesday.")
 
 ## Output
@@ -43,7 +43,7 @@ Ask in one message:
 ```
 1. Channel name / wordmark
 2. Tagline — 1 line, max 10 words, sentence-case ending in period
-3. Optional category strip — short topic labels separated by mid-dot
+3. Optional category strip — short topic labels, set apart by spacing rather than dots or pipes
 4. Optional secondary cue — upload schedule or call-to-action
 5. Social handle (optional, footer position)
 ```
@@ -55,11 +55,11 @@ If the user gives 11+ words for the tagline, push back: "It needs to fit in the 
 The full banner and safe zone preview must show the same content treatment — they're the same asset rendered at different framings. Pick ONE:
 
 - `chrome-led` — wordmark + tagline + small meta strip. Brand-earned for editorial channels (Shane's instinct).
-- `inverse-text` — full canvas dark inversion (canonical v2 feature treatment). Wordmark in cream on ink.
+- `inverse-text` — full canvas dark inversion (canonical v2 feature treatment). Wordmark in the surface color on ink.
 - `type-only` — wordmark at max scale, tagline below; no chrome.
 - `object-of-content` — banner looks like a fragment of the channel's actual content (e.g. a working-notes index excerpt; a transcript line)
 
-The wider 2560×1440 canvas EXTENDS the safe zone composition with breathing room — typically empty cream space or a subtle column rule pattern. It does NOT add additional content beyond the safe zone. The reason: TV viewers see the empty bleed area; it should feel intentional (negative space), not like a missed opportunity.
+The wider 2560×1440 canvas EXTENDS the safe zone composition with breathing room — plain surface, with no pattern or grid. It does NOT add additional content beyond the safe zone. The reason: TV viewers see the empty bleed area; it should feel intentional (negative space), not like a missed opportunity.
 
 ### 4. Generate the HTML
 
@@ -220,7 +220,7 @@ Governed by three shared canonical references — read them, do not restate them
 
 - **Two canvases, one composition.** Both render the same brand treatment; they exist to verify cross-device legibility, not to show different designs.
 - **Safe zone is non-negotiable.** Mobile + desktop visitors see ONLY the 1546×423 center. If your wordmark or tagline doesn't fit there, redo with smaller scale.
-- **Wider bleed is intentional negative space.** Don't fill it with decoration to "use the space" — TV viewers should see committed cream surface or a subtle pattern, not panic-filled iconography.
+- **Wider bleed is intentional negative space.** Don't fill it with decoration to "use the space" — TV viewers should see a committed plain surface, not panic-filled iconography.
 - **Pixel exactness on both canvases.**
 - **Token-pure.** Every visual value via `var(--*)` from tokens.css.
 - **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list.

@@ -38,7 +38,7 @@ Ask in one message:
 1. Video title (full title that goes in YouTube's title field)
 2. Thumbnail text — 2–4 words MAX that appear ON the image. This is your visual hook, not your title.
    Examples: "Built it wrong" / "Faster than you'd think" / "Why I quit Vim" / "Day 47"
-3. Optional episode/series marker (e.g. "EP. 12" or "PART 3 / 5")
+3. Optional episode/series marker, only for a real series (e.g. "EP. 12" or "PART 3 / 5")
 4. Optional supporting micro-text under the hook (max 6 words)
 ```
 
@@ -160,7 +160,7 @@ Video title (for YouTube field, NOT on canvas): "<title>"
 Thumbnail text (on canvas): "<hook>"
 -->
 <article class="canvas <modifier classes>">
-  <span class="marker"><episode marker, e.g. "EP. 12 — TITLE"></span>
+  <!-- real series only: <span class="marker">EP. 12</span> -->
   <h1 class="hook"><hook text — split into words for stacked variant></h1>
   <span class="mark"><Brand mark></span>
 </article>

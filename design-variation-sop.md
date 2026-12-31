@@ -61,7 +61,7 @@ Each is a concrete commitment. "One forbidden thing" keeps the direction from dr
 
 ### Editorial / literary
 - **Type:** serif display (Fraunces, Playfair Display, Crimson Pro, Newsreader) + restrained sans or mono labels. Large measure, real text scale.
-- **Color:** warm paper surface (not pure white), near-black ink, one quiet accent. Hairline rules, never boxes.
+- **Color:** a paper surface taken from the subject (newsprint grey, bright coated white, a tinted stock), near-black ink, one quiet accent. Not cream with a rust accent by reflex (anti-patterns §3). Hairline rules, never boxes.
 - **Radius:** 0–2px. **Density:** spacious, long-form rhythm. **Layout:** strong left axis, drop caps / standfirsts / bylines used honestly (not as cosplay — see anti-patterns §5).
 - **Forbidden here:** cards, filled buttons, icon grids.
 
@@ -78,8 +78,8 @@ Each is a concrete commitment. "One forbidden thing" keeps the direction from dr
 - **Forbidden here:** mid-weights, low contrast, polite scale.
 
 ### Technical / engineering
-- **Type:** IBM Plex Sans/Mono, Source Sans 3; mono caps labels mandatory.
-- **Color:** cool neutrals or near-black; single saturated signal accent (often green/amber); grid-paper texture allowed.
+- **Type:** IBM Plex Sans/Mono, Source Sans 3; mono caps labels on data, units and axes, never as an eyebrow above a heading.
+- **Color:** cool neutrals or near-black; single saturated signal accent (often green/amber); no grid-paper texture behind content.
 - **Radius:** 0–2px. **Density:** compact, information-dense. **Layout:** tabular, aligned, instrument-panel discipline.
 - **Forbidden here:** decorative color, soft radius, generous whitespace.
 
@@ -102,7 +102,7 @@ Each is a concrete commitment. "One forbidden thing" keeps the direction from dr
 - **Forbidden here:** a second expressive element competing with the type.
 
 ### Archival / index
-- **Type:** mono or grotesque caps; numbered; tabular figures.
+- **Type:** mono or grotesque caps; tabular figures; numbered only where the number identifies a real entry.
 - **Color:** paper + ink + one stamp-like accent. Hairline rules and tables.
 - **Radius:** 0. **Density:** dense, catalog-like. **Layout:** looks like a ledger / index / catalog of the actual content (an `object-of-content` archetype).
 - **Forbidden here:** hero blocks, marketing chrome, CTAs styled as buttons.
