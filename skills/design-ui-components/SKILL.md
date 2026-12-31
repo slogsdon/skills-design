@@ -91,7 +91,7 @@ Mono uppercase tracked label. Variations: with hairline beside, with date prefix
 **Critical:** eyebrows are a tell when overused. They appear by default on a lot of AI-generated layouts and that's exactly the problem. Mark this category in the library as `OPTIONAL — apply only when the artifact genuinely needs category/section anchoring`. Never include the eyebrow in default scaffolds for platform skills; let the platform skill decide whether to invoke it per-artifact.
 
 #### b. Hairlines
-1px full-width rules. Variations: full-width, indented, with center label ("§").
+1px full-width rules. Variations: full-width, indented.
 
 #### c. Type scale samples
 Render each type level from `DESIGN.md` once with the same string ("Build something obvious."). Useful as a quick reference for platform skills.
@@ -107,7 +107,7 @@ Each in 3 sizes (sm, md, lg). Show hover state via `:hover` rules.
 *Opt-in:* tertiary with arrow suffix. This covers buttons and calls to action, not the outward arrow on a link to another site.
 
 #### e. Badges / tags
-Small inline labels. Variations: solid, outline, dot-prefixed, with count ("New 3", the count set apart by spacing or weight).
+Small inline labels. Variations: solid, outline, dot-prefixed (only for something live right now), with count ("New 3", the count set apart by spacing or weight).
 
 *Opt-in:* count joined by a separator character ("New · 3").
 
@@ -141,13 +141,13 @@ Big number (`display-xl` or larger via `clamp()`) + small label. The unit (%, ×
 - Definition list (term in eyebrow, def in body)
 
 #### l. Pull quotes
-Display serif italic, large size, with indent rule on the left. Attribution sits below in eyebrow style with em-dash prefix.
+Display serif italic, large size, with indent rule on the left. Attribution sits below in body type, set apart by position. No em-dash prefix.
 
 #### m. Avatar / headshot frame
 Square or circle (matches `--radius-*` philosophy). With optional 1px ring + name plate beneath in eyebrow + role.
 
 #### n. Footer block
-Eyebrow-style row: brand mark + URL + date + version. Used as the consistent signature on every platform artifact.
+Brand mark, with a URL or date only if the reader needs it. Body type, not tracked caps, and no dots or pipes between parts. Not a fixed signature: placement must vary or be absent across artifacts (anti-patterns §7).
 
 #### o. Brand mark placeholder
 A typographic logotype using the display family. Provide 2–3 variations: the wordmark plain, the wordmark with a hairline rule above or below, the wordmark with a single-character accent (a period in accent color, an em-dash, etc.).
