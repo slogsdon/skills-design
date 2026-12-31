@@ -36,7 +36,7 @@ body {
   Brand: Shane Logsdon (v1)
   Use: link-in-bio destination for social profiles
 
-  Variation register: editorial-cream — numbered link rows with hairline separators.
+  Variation register: editorial — plain link rows with hairline separators.
   "Current" link gets the amber accent (semantic, marking active state).
 */
 
@@ -73,7 +73,7 @@ body {
 .links li:last-child { border-bottom: 1px solid var(--color-rule); }
 .links a {
   display: grid;
-  grid-template-columns: 32px 1fr auto;
+  grid-template-columns: 1fr auto;
   gap: 12px;
   padding: 18px 0;
   align-items: baseline;
@@ -82,10 +82,6 @@ body {
   transition: color 200ms;
 }
 .links a:hover { color: var(--color-ink-soft); }
-.links .num {
-  font-family: var(--type-mono); font-size: 12px;
-  letter-spacing: 0.06em; color: var(--color-ink-3);
-}
 .links .label {
   font-family: var(--type-display); font-weight: 500;
   font-size: 18px; line-height: 1.25; letter-spacing: -0.005em;
@@ -95,21 +91,19 @@ body {
   font-family: var(--type-sans); font-size: 13px;
   font-weight: 400; color: var(--color-ink-3);
 }
-.links .arrow {
+.links .chevron {
   font-family: var(--type-mono); font-size: 14px;
   color: var(--color-ink-3);
   transition: transform 200ms, color 200ms;
 }
-.links a:hover .arrow { transform: translateX(3px); color: var(--color-ink); }
+.links a:hover .chevron { transform: translateX(3px); color: var(--color-ink); }
 
-.links li.is-current .num { color: var(--color-accent); }
-.links li.is-current .arrow { color: var(--color-accent); }
+.links li.is-current .chevron { color: var(--color-accent); }
 .links li.is-current::before {
-  content: '§ CURRENT — JUST PUBLISHED';
+  content: 'Just published';
   display: block;
   padding: 10px 0 0 0;
-  font-family: var(--type-mono); font-size: 10px;
-  letter-spacing: 0.18em;
+  font-family: var(--type-mono); font-size: 13px;
   color: var(--color-accent);
 }
 
@@ -132,43 +126,38 @@ body {
     <p class="tagline">Field notes from the payments and platforms stack.</p>
   </header>
 
-  <ol class="links">
+  <ul class="links">
     <li class="is-current">
       <a href="https://shane.logsdon.io/articles/technical-deep-dives/the-ax-shift">
-        <span class="num">01</span>
         <span class="label">The AX Shift<span class="meta">You're still designing for yourself · 2026.04.27</span></span>
-        <span class="arrow">→</span>
+        <span class="chevron" aria-hidden="true">›</span>
       </a>
     </li>
     <li>
       <a href="https://shane.logsdon.io/articles">
-        <span class="num">02</span>
         <span class="label">Working notes<span class="meta">Field-notes index — payments, platforms, AX</span></span>
-        <span class="arrow">→</span>
+        <span class="chevron" aria-hidden="true">›</span>
       </a>
     </li>
     <li>
       <a href="https://shane.logsdon.io/about">
-        <span class="num">03</span>
         <span class="label">About<span class="meta">Technical product leader · Louisville · GMT−5</span></span>
-        <span class="arrow">→</span>
+        <span class="chevron" aria-hidden="true">›</span>
       </a>
     </li>
     <li>
       <a href="https://github.com/globalpayments-samples/gh-monthly">
-        <span class="num">04</span>
         <span class="label">gh-monthly<span class="meta">Open source — GitHub activity reports in Rust</span></span>
-        <span class="arrow">→</span>
+        <span class="chevron" aria-hidden="true">›</span>
       </a>
     </li>
     <li>
       <a href="https://shane.logsdon.io/contact">
-        <span class="num">05</span>
         <span class="label">Get in touch<span class="meta">Open to conversations</span></span>
-        <span class="arrow">→</span>
+        <span class="chevron" aria-hidden="true">›</span>
       </a>
     </li>
-  </ol>
+  </ul>
 
   <footer class="bio-foot">
     <a href="https://twitter.com/shanelogsdon">@shanelogsdon</a>

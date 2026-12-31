@@ -50,7 +50,7 @@ Ask in one message:
 
 The link-in-bio is small surface area, so the variation lever is the OVERALL register:
 
-- `editorial-cream` — cream page, Fraunces wordmark, link entries as numbered list with hairline rules. Most editorial.
+- `editorial` — brand surface, wordmark in the display face, link entries as plain rows with hairline rules. Most editorial.
 - `inverted` — full dark inversion canvas (canonical v2 feature treatment). Reads as confident; rare for link-in-bio formats which lean cheerful by default.
 - `mono-stack` — mono-led, technical register. Each link as a code-style row. Best for engineering-audience brands.
 - `chrome-led` — wordmark + tagline + buttons-vertical-stack. **Last resort.** This is the Linktree default the skill exists to avoid.
@@ -100,7 +100,7 @@ body {
 .wordmark { font-family: var(--type-display-family); font-weight: 600; font-size: 28px; line-height: 1.0; letter-spacing: -0.01em; color: var(--color-ink); margin: 0; }
 .tagline { font-family: var(--type-display-family); font-style: italic; font-weight: 400; font-size: 16px; line-height: 1.45; color: var(--color-ink-soft); margin: 12px 0 0; max-width: 32ch; }
 
-/* Link list — numbered, no buttons, no rounded rectangles */
+/* Link list — hairline rows, no numbers, no buttons, no rounded rectangles */
 .links { list-style: none; padding: 0; margin: 0 0 48px; flex: 1; }
 .links li {
   border-top: 1px solid var(--color-rule);
@@ -108,7 +108,7 @@ body {
 .links li:last-child { border-bottom: 1px solid var(--color-rule); }
 .links a {
   display: grid;
-  grid-template-columns: 32px 1fr auto;
+  grid-template-columns: 1fr auto;
   gap: 12px;
   padding: 18px 0;
   align-items: baseline;
@@ -117,12 +117,6 @@ body {
   transition: color 200ms;
 }
 .links a:hover { color: var(--color-ink-soft); }
-.links .num {
-  font-family: var(--type-mono-family);
-  font-size: 12px; letter-spacing: 0.06em;
-  color: var(--color-ink-3);
-  align-self: baseline;
-}
 .links .label {
   font-family: var(--type-display-family);
   font-weight: 500; font-size: 18px; line-height: 1.3;
@@ -136,23 +130,22 @@ body {
   font-weight: 400;
   color: var(--color-ink-3);
 }
-.links .arrow {
+.links .chevron {
   font-family: var(--type-mono-family);
   font-size: 14px;
   color: var(--color-ink-3);
   transition: transform 200ms, color 200ms;
 }
-.links a:hover .arrow { transform: translateX(3px); color: var(--color-ink); }
+.links a:hover .chevron { transform: translateX(3px); color: var(--color-ink); }
 
 /* "Current" link — brand accent */
-.links li.is-current .num { color: var(--color-accent); }
-.links li.is-current .arrow { color: var(--color-accent); }
+.links li.is-current .chevron { color: var(--color-accent); }
 .links li.is-current::before {
-  content: 'CURRENT';
+  content: 'Current';
   display: block;
   padding: 8px 0 0;
   font-family: var(--type-mono-family);
-  font-size: 10px; letter-spacing: 0.18em;
+  font-size: 13px;
   color: var(--color-accent);
 }
 
@@ -179,16 +172,15 @@ body {
     <p class="tagline">[tagline]</p>
   </header>
 
-  <ol class="links">
+  <ul class="links">
     <li>
       <a href="[url 1]">
-        <span class="num">01</span>
         <span class="label">[link 1 label]<span class="meta">[optional meta]</span></span>
-        <span class="arrow">→</span>
+        <span class="chevron" aria-hidden="true">›</span>
       </a>
     </li>
     <!-- repeat per link -->
-  </ol>
+  </ul>
 
   <footer class="bio-foot">
     <a href="[social 1 url]">[social 1 handle]</a>
@@ -205,7 +197,7 @@ body {
 - [ ] Page renders correctly at 375px width AND at desktop widths (centered, max 375px column)
 - [ ] No JavaScript required for any functionality
 - [ ] Variation register documented — NOT `chrome-led` unless explicitly justified
-- [ ] Links use the numbered-row pattern, NOT vertically stacked rounded buttons (the Linktree-default tell)
+- [ ] Links are plain hairline rows with no numbers, NOT vertically stacked rounded buttons (the Linktree-default tell)
 - [ ] At MOST one link marked as "current" (per brand-canonical use of accent)
 - [ ] **Read `../../design-anti-patterns.md` and verify the page violates none of its rules.** Pay special attention to sections 1 (no orbs, no gradients, no decorative imagery), 2 (no italics-emphasis OR single-word color emphasis as default — except the "current" link uses accent semantically, which is allowed), and 4 (architecture must reach inner blocks)
 - [ ] All copy is sentence-case per brand voice
@@ -247,7 +239,7 @@ Governed by three shared canonical references — read them, do not restate them
 
 - **Deliverable HTML, not a screenshot artifact.** No `.canvas` div. The page IS the deliverable.
 - **375px design width, centered on desktop.** This is a mobile-first format because that's where the audience clicks from social bios.
-- **Numbered list, not button stack.** The link rows are list items with hairline separators — not card-styled rounded buttons.
+- **Plain rows, not button stack.** No numbers: links are not steps. The chevron marks a row that opens something. The link rows are list items with hairline separators — not card-styled rounded buttons.
 - **CSS-only.** No JavaScript. The page works with JS disabled.
 - **Accent used at most once per page.** Reserved for the "current" link or absent entirely.
 - **Token-pure.** Every visual value via `var(--*)` from tokens.css.

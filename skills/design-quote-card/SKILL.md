@@ -1,7 +1,7 @@
 ---
 name: design-quote-card
 description: |
-  Generate a pull-quote / insight card — TWO pixel-exact HTML canvases in one file: 1080×1080 (square, default) AND 1080×1920 (story variant). Text-dominant, Fraunces-led, no chrome. The quote IS the artifact. Reads ./design/<brand-slug>/DESIGN.md, tokens.css, and components.html. Triggers include "quote card for X", "pull quote", "insight card", "/quote-card".
+  Generate a pull-quote / insight card — TWO pixel-exact HTML canvases in one file: 1080×1080 (square, default) AND 1080×1920 (story variant). Text-dominant, set in the brand's display face, no chrome. The quote IS the artifact. Reads ./design/<brand-slug>/DESIGN.md, tokens.css, and components.html. Triggers include "quote card for X", "pull quote", "insight card", "/quote-card".
 ---
 
 # Skill: quote-card
@@ -25,7 +25,6 @@ This is the artifact format most prone to AI-default tells: large opening quotat
 - **Required:** brand slug, the quote text (1 sentence, sentence-case ending in period per brand voice; max ~25 words)
 - **Optional:** attribution (e.g. "Shane Logsdon, 2026" — usually omitted if the brand IS the speaker)
 - **Optional:** source — link to the longer piece the quote is from
-- **Optional:** type-accent — one word in the quote to set in `--color-accent`
 
 ## Output
 
@@ -47,7 +46,6 @@ Ask in one message:
 1. Quote text — 1 sentence, sentence-case ending in period (max ~25 words; push back if longer)
 2. Optional attribution — name + date, OR omit if the brand IS the speaker
 3. Optional source — URL to the longer piece this quote is from
-4. Optional type-accent word — one word from the quote to set in the brand's accent color (used as a SUBJECT marker, not generic emphasis)
 ```
 
 If the user provides 26+ words, push back: "Quote cards work at 25 words or fewer. Cut the support — keep the claim. What's the line that lands?" Don't proceed until they agree.
@@ -57,7 +55,7 @@ If the user provides 26+ words, push back: "Quote cards work at 25 words or fewe
 Pick ONE archetype — quote cards reward severe restraint:
 
 - `type-only` — the quote at MAX scale, asymmetric anchor (top-left or bottom-right), no chrome. Strongest for short claims.
-- `inverse-text` — full canvas dark inversion (canonical v2 feature treatment). The quote in cream on ink. Reads with conviction.
+- `inverse-text` — full canvas dark inversion (canonical v2 feature treatment). The quote in the surface color on ink. Reads with conviction.
 - `pattern-led` — repeating text fragments as background; the quote breaks through as the punctum. Risky — only use if the quote concept invites the device.
 - `inverted-text` — quote carved out of a body-text wall (the body is the negative, quote is the positive). Editorial-architectural.
 
@@ -103,7 +101,7 @@ body { display: flex; flex-direction: column; align-items: center; gap: 32px; pa
   align-items: end;          /* bottom-anchored default; switch per variation */
 }
 
-/* The quote — Fraunces serif at scale */
+/* The quote — the brand's display face at scale */
 .quote {
   font-family: var(--type-display-family);
   font-weight: 400;
@@ -114,7 +112,6 @@ body { display: flex; flex-direction: column; align-items: center; gap: 32px; pa
   color: var(--color-ink);
   /* NO opening/closing quote glyph — typography is the quote, not the marks */
 }
-.quote .accent { color: var(--color-accent); }
 
 /* Optional attribution — small, asymmetric, NOT centered */
 .attribution {
@@ -124,7 +121,6 @@ body { display: flex; flex-direction: column; align-items: center; gap: 32px; pa
   font-size: 14px; letter-spacing: 0.06em;
   color: var(--color-ink-3);
 }
-.attribution::before { content: '— '; color: var(--color-ink-3); }
 
 /* Story canvas — 1080×1920 */
 .canvas-story {
@@ -165,7 +161,7 @@ Variation choices:
 
 <span class="canvas-label">→ Square · 1080×1080 · screenshot for IG feed / LinkedIn</span>
 <article class="canvas canvas-square">
-  <p class="quote">[the quote, with optional <span class="accent">[one accent word]</span>]</p>
+  <p class="quote">[the quote]</p>
   <!-- optional attribution — omit if brand IS the speaker -->
 </article>
 
@@ -186,7 +182,7 @@ Variation choices:
 - [ ] Layout is NOT center-anchored (unless the quote is a single short line and center is genuinely the right anchor)
 - [ ] Architecture archetype documented AND differs from the most recent quote card for this brand
 - [ ] **Read `../../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 1 (no gradients behind text — text on solid surface only), 2 (no italics-emphasis OR single-word color emphasis as decoration), 4 (architecture must reach inner blocks), and 5 (no editorial-cosplay markers)
-- [ ] Type-accent (if used) is on the SUBJECT word of the quote, not a generic adjective
+- [ ] No single word set in `--color-accent` (anti-patterns §2)
 - [ ] No attribution if the brand IS the speaker (avoid the "— Shane Logsdon" cliché on Shane's own quotes)
 - [ ] Story canvas respects IG chrome (top 270px / bottom 240px reserved padding for app UI)
 
@@ -226,7 +222,7 @@ Governed by three shared canonical references — read them, do not restate them
 ## Rules
 
 - **No quotation mark glyphs.** The decorative ❝/❞ around a pull quote is the format's most-overused tell. Typography carries the weight; the glyphs add nothing.
-- **No gradient backgrounds.** Quote on a solid surface — cream OR inverted ink. No purple-to-cyan, no anything-to-anything.
+- **No gradient backgrounds.** Quote on a solid surface — the brand surface OR inverted ink. No purple-to-cyan, no anything-to-anything.
 - **Centered layout requires justification.** Default to top-anchored, bottom-anchored, or off-grid. Centered is fine for one-line quotes where it's the right answer — never as a default reach.
 - **Word count: 25 max.** Push back on the user if longer. Quote cards land at the speed of a single read.
 - **Pixel exactness on both canvases.**

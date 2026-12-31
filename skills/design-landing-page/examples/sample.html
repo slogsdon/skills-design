@@ -170,13 +170,12 @@ body {
 /* Footer */
 .site-foot {
   padding: 48px 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
   font-family: var(--type-mono); font-size: 12px;
   letter-spacing: 0.06em;
   color: var(--color-ink-3);
 }
+.site-foot__inner { display: flex; flex-wrap: wrap; gap: 8px 32px; }
+.site-foot__inner > :first-child { margin-right: auto; }
 .site-foot .pos { color: var(--color-ink); }
 
 @media (max-width: 720px) {
@@ -247,7 +246,7 @@ body {
 </main>
 
 <footer class="site-foot">
-  <div class="container" style="display: flex; justify-content: space-between; align-items: baseline;">
+  <div class="container site-foot__inner">
     <span>© 2026 Shane Logsdon · Louisville · GMT−5</span>
     <span><span class="pos">shane.logsdon.io</span> · field notes from the payments stack</span>
   </div>

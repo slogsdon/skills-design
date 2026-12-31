@@ -121,7 +121,6 @@ body {
   margin: 0;
   max-width: 18ch;
 }
-.hero h1 .accent { color: var(--color-accent); }
 .hero .dek {
   font-size: 19px;
   line-height: 1.55;
@@ -194,14 +193,13 @@ body {
 .site-foot {
   padding: 48px 0;
   border-top: 1px solid var(--color-rule);
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
   font-family: var(--type-mono-family);
   font-size: 12px;
   letter-spacing: 0.06em;
   color: var(--color-ink-3);
 }
+.site-foot__inner { display: flex; flex-wrap: wrap; gap: 8px 32px; }
+.site-foot__inner > :first-child { margin-right: auto; }
 .site-foot .pos { color: var(--color-ink); }
 
 /* === Responsive — mobile-first override === */
@@ -227,7 +225,7 @@ body {
   <!-- === HERO === -->
   <section class="hero">
     <div class="container">
-      <h1>[hero claim, with optional <span class="accent">[one word]</span> in accent]</h1>
+      <h1>[hero claim]</h1>
       <p class="dek">[supporting dek — 1-2 sentences]</p>
       <a class="cta-link cta-link--accent" href="[CTA destination]">[primary CTA text]</a>
     </div>
@@ -266,9 +264,10 @@ body {
 </main>
 
 <footer class="site-foot">
-  <div class="container site-foot__inner" style="display: flex; justify-content: space-between; align-items: baseline;">
+  <div class="container site-foot__inner">
     <span>[copyright line]</span>
-    <span><span class="pos">[brand handle]</span> · [secondary link]</span>
+    <span class="pos">[brand handle]</span>
+    <span>[secondary link]</span>
   </div>
 </footer>
 
@@ -282,7 +281,7 @@ body {
 - [ ] Hero archetype documented — NOT `chrome-led` unless explicitly justified
 - [ ] Feature blocks have NO icons-in-circles, NO cards-with-shadows, NO centered-template layouts — just a name and a description, with no number or label above
 - [ ] CTA is `.cta-link` (underlined text link, no arrow unless the brand file asks for one) — NOT a filled blue button
-- [ ] `.accent` color used on AT MOST one word in the hero headline
+- [ ] No single word of the headline set in the accent color (anti-patterns §2)
 - [ ] **Read `../../design-anti-patterns.md` and verify the page violates none of its rules.** Pay special attention to sections 1 (no orbs, no gradients, no isometric illustrations, no stock photo cliches), 2 (no italics-emphasis OR single-word color emphasis as default), 4 (architecture must reach inner blocks; no center-aligned hero with template), and 6 (no marketing-phrase clichés — "single pane of glass", "digital transformation", "next-generation")
 - [ ] No animation on scroll (no fade-ins, no parallax, no slide-up)
 - [ ] All copy is sentence-case ending in period per brand voice

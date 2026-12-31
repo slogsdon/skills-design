@@ -21,7 +21,7 @@ The same headline + meta render in both canvases at appropriate proportions. Scr
 ## Inputs
 
 - **Required:** brand slug, post title / hero headline (1 sentence, ending in period per brand voice)
-- **Optional:** dek (1 supporting sentence), category label, dateline, optional type-accent word (one word in the headline to set in `--color-accent`)
+- **Optional:** dek (1 supporting sentence), category label, dateline
 
 ## Output
 
@@ -46,7 +46,6 @@ Ask in one message:
 2. Optional dek — 1 supporting sentence (max ~18 words)
 3. Category label — short string (e.g. "field notes", "strategic insights")
 4. Dateline — YYYY.MM.DD
-5. Optional type-accent word — one word from the headline to set in the brand's accent color
 ```
 
 ### 3. Pick variation — ARCHITECTURE FIRST
@@ -142,7 +141,7 @@ Variation choices:
 Adapt the inner content per archetype. For example:
 - **`chrome-led`**: dateline + category at top, headline center, dek + author at bottom
 - **`type-only`**: headline fills the canvas at max scale
-- **`inverse-text`**: full canvas dark inversion (`background: var(--color-ink); color: var(--color-surface);`); headline in cream
+- **`inverse-text`**: full canvas dark inversion (`background: var(--color-ink); color: var(--color-surface);`); headline in the surface color
 - **`object-of-content`**: looks like a fragment of the article — excerpt, pull-quote, dateline strip mimicking the in-article layout
 
 ### 5. Verify and report

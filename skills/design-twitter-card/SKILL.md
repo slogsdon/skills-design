@@ -107,13 +107,6 @@ html, body { margin: 0; padding: 0; background: #2a2a2a; min-height: 100vh; disp
   justify-content: <by variation>;
 }
 
-.eyebrow {
-  font: var(--type-label-caps-weight) var(--type-label-caps-size)/var(--type-label-caps-leading) var(--type-label-caps-family);
-  letter-spacing: var(--type-label-caps-tracking);
-  text-transform: uppercase;
-  color: var(--color-ink-soft);
-}
-
 .headline {
   font: var(--type-display-xl-weight) var(--type-display-xl-size)/var(--type-display-xl-leading) var(--type-display-xl-family);
   letter-spacing: var(--type-display-xl-tracking);
@@ -122,15 +115,10 @@ html, body { margin: 0; padding: 0; background: #2a2a2a; min-height: 100vh; disp
   font-size: clamp(48px, 6vw, 96px);
 }
 
-.footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  border-top: 1px solid var(--color-rule);
-  padding-top: var(--space-md);
-  font: var(--type-label-caps-weight) var(--type-label-caps-size)/var(--type-label-caps-leading) var(--type-label-caps-family);
-  letter-spacing: var(--type-label-caps-tracking);
-  text-transform: uppercase;
+.signature {
+  margin-top: auto;
+  font-family: var(--type-body-md-family);
+  font-size: var(--type-body-md-size);
   color: var(--color-ink-soft);
 }
 
@@ -147,15 +135,13 @@ Variation choices:
   composition: <picked>
 -->
 <article class="canvas">
+  <!-- This is the base for every archetype except `chrome-led`, the only one that adds an eyebrow and a footer row.
+       Omit the signature when the archetype has no chrome, and vary where it sits between artifacts. -->
   <header>
-    <span class="eyebrow"><eyebrow text></span>
     <h1 class="headline"><headline></h1>
+    <!-- optional supporting line or URL -->
   </header>
-  <footer class="footer">
-    <span><Brand mark or @handle></span>
-    <span><YYYY.MM.DD></span>
-    <span><optional URL or topic tag></span>
-  </footer>
+  <p class="signature"><Brand mark or @handle></p>
 </article>
 </body>
 </html>
@@ -174,7 +160,7 @@ Twitter/X rules:
 - First 70 chars are the preview when quote-tweeted — front-load the claim
 - Style by user choice:
   - **claim**: declarative single-line punchline
-  - **thread-starter**: hook + "🧵 below" or "(1/X)" — but since no emojis by default, use "→" or numbering
+  - **thread-starter**: hook + "🧵 below" or "(1/X)" — but since no emojis by default, use the "(1/X)" count
   - **quote**: pull quote from the artifact + attribution
   - **question**: provocative ask + context
 

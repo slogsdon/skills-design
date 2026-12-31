@@ -19,7 +19,7 @@ This skill is the most extreme reduction test in the platform-skills set. A busi
 - **Required:** brand slug, name, title/role
 - **Required:** primary contact (email OR URL — pick the one most likely to lead to a conversation)
 - **Optional:** secondary contact (the other of email/URL)
-- **Optional:** location (city · timezone)
+- **Optional:** location (city, timezone)
 - **Optional:** secondary handle (e.g. GitHub for engineering brands)
 
 ## Output
@@ -43,7 +43,7 @@ Ask in one message:
 2. Title / role — short, sentence-case (no periods on titles — they're labels not sentences)
 3. Primary contact — pick ONE: email OR URL (the one you most want to receive)
 4. Optional secondary contact — the other one
-5. Optional location — city · timezone (e.g. "Louisville · GMT−5")
+5. Optional location — city, timezone (e.g. "Louisville, GMT−5")
 6. Optional secondary handle — e.g. "github.com/handle" for engineering brands
 ```
 
@@ -61,13 +61,13 @@ This is the rare skill where the front and back can take DIFFERENT visual approa
 **Back archetype:**
 - `wordmark-dominant` — full brand wordmark centered or off-center; nothing else. The mark IS the back.
 - `single-mark` — a single brand device (single character, monogram, or symbol) at maximum scale.
-- `inverse-text` — dark inversion with wordmark in cream. Mirrors the front if front is also inverted.
-- `chromeless` — the back is intentionally near-empty cream. The negative space IS the message.
+- `inverse-text` — dark inversion with wordmark in the surface color. Mirrors the front if front is also inverted.
+- `chromeless` — the back is an intentionally near-empty surface. The negative space IS the message.
 
 **Color treatment** — pick a relationship between front and back:
-- `same-surface` (both cream OR both inverted)
-- `inverted-back` (front cream, back dark — a register flip when you turn the card)
-- `inverted-front` (front dark, back cream — punchy front, quiet back)
+- `same-surface` (both on surface OR both inverted)
+- `inverted-back` (front on surface, back dark — a register flip when you turn the card)
+- `inverted-front` (front dark, back on surface — punchy front, quiet back)
 
 ### 4. Generate the HTML
 
@@ -186,7 +186,7 @@ Variation choices:
   <div class="front-contact">
     <span><span class="label">Email</span>[email@domain]</span>
     <span class="secondary"><span class="label">Web</span>[domain.com]</span>
-    <span class="secondary"><span class="label">Loc</span>[city · timezone]</span>
+    <span class="secondary"><span class="label">Loc</span>[city, timezone]</span>
   </div>
 </article>
 

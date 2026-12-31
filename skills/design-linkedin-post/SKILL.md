@@ -38,7 +38,7 @@ Ask in one message:
 ```
 1. Headline — the single sentence on the image (max 8 words for legibility at feed scale)
 2. Optional supporting line (max 14 words)
-3. Optional CTA text (e.g. "Read more →") — leave blank to omit
+3. Optional CTA text (e.g. "Read the 4-minute teardown") — leave blank to omit
 4. Attribution — your name + role, or leave blank for a clean unsigned look
 5. Companion text style: insight | story | announcement | question
 ```
@@ -109,25 +109,11 @@ html, body { margin: 0; padding: 0; background: #2a2a2a; min-height: 100vh; disp
   font-size: clamp(40px, 5vw, 72px);
 }
 
-/* Eyebrow above headline */
-.eyebrow {
-  font: var(--type-label-caps-weight) var(--type-label-caps-size)/var(--type-label-caps-leading) var(--type-label-caps-family);
-  letter-spacing: var(--type-label-caps-tracking);
-  text-transform: uppercase;
-  color: var(--color-ink-soft);
-  margin-bottom: var(--space-md);
-}
-
-/* Footer row: brand + date + cta */
-.footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  border-top: 1px solid var(--color-rule);
-  padding-top: var(--space-md);
-  font: var(--type-label-caps-weight) var(--type-label-caps-size)/var(--type-label-caps-leading) var(--type-label-caps-family);
-  letter-spacing: var(--type-label-caps-tracking);
-  text-transform: uppercase;
+/* Signature: one line, no rule, no columns */
+.signature {
+  margin-top: auto;
+  font-family: var(--type-body-md-family);
+  font-size: var(--type-body-md-size);
   color: var(--color-ink-soft);
 }
 
@@ -148,16 +134,14 @@ Variation choices:
   composition: <picked>
 -->
 <article class="canvas">
+  <!-- This is the base for every archetype except `chrome-led`, the only one that adds an eyebrow and a footer row.
+       Omit the signature when the archetype has no chrome, and vary where it sits between artifacts. -->
   <header>
-    <span class="eyebrow"><eyebrow text — typically the topic category, never the brand name itself></span>
     <h1 class="headline"><headline></h1>
     <!-- optional supporting line -->
+    <!-- optional CTA line: plain text, no arrow -->
   </header>
-  <footer class="footer">
-    <span><Brand mark or name></span>
-    <span><YYYY.MM.DD></span>
-    <span><optional CTA, e.g. "Read more →"></span>
-  </footer>
+  <p class="signature"><Brand mark or @handle></p>
 </article>
 </body>
 </html>

@@ -37,7 +37,7 @@ Ask in one message:
 
 ```
 1. Header text — the masthead string (max 6 words)
-2. Optional issue number / dateline (e.g. "Issue 003 · 2026.05.02")
+2. Optional issue number / dateline (e.g. "Issue 003, 2026.05.02")
 3. Optional tagline / subtitle (max 6 words)
 ```
 
@@ -49,7 +49,7 @@ Pick ONE. Newsletter headers favor restraint — pick the simplest archetype tha
 
 - `chrome-led` — masthead title + meta strip (issue / date). The classic newsletter header pattern; brand-earned for editorial titles.
 - `type-only` — title alone at maximum scale; no meta at all.
-- `inverse-text` — full canvas dark inversion (canonical v2 feature treatment) — masthead in cream on ink.
+- `inverse-text` — full canvas dark inversion (canonical v2 feature treatment) — masthead in the surface color on ink.
 - `object-of-content` — looks like a printed masthead from a magazine/quarterly cover.
 
 Then pick:

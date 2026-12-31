@@ -48,13 +48,13 @@ Ask in one message:
 Carousel formats reward visual variation between cover and content. The discipline:
 
 **Cover slide** (slide 1) — picks from the most distinctive archetypes:
-- `single-word` — one massive Fraunces serif word
+- `single-word` — one massive word in the brand's display face
 - `inverse-text` — full canvas dark inversion with the carousel's claim as the headline
 - `number-led` — the topic's defining stat dominates the cover
 - `type-only` — the topic statement at maximum scale, no chrome
 
 **Content slides** (slides 2 through N-1) — picks from CONSISTENT archetypes (slides should feel like a series, not a deck of mismatched cards):
-- `chrome-led` — running head + numbered headline + brief body
+- `chrome-led` — running head + headline + brief body
 - `object-of-content` — looks like a fragment from the brand's actual writing
 - `pattern-led` — typographic pattern with a punctum
 
@@ -63,7 +63,7 @@ Carousel formats reward visual variation between cover and content. The discipli
 - `inverse-text` with the CTA as the carved headline
 - `single-word` ("more.") with URL beneath
 
-**Color treatment** must hold across all slides for series coherence: `cream-page` | `inverted-feature-on-cover` (cover dark, body cream, closing dark to bookend) | `full-cream`.
+**Color treatment** must hold across all slides for series coherence: `inverted-feature-on-cover` (cover dark, body on surface, closing dark to bookend) | `full-surface` | `full-inverted`.
 
 **Cross-artifact rule:** if a recent carousel for this brand used a particular cover archetype, vary it.
 
@@ -158,7 +158,7 @@ Variation choices:
 ### 5. Per-slide content guidance
 
 - **Cover (slide 1)**: the carousel's claim or topic, set at maximum scale per chosen archetype. NO chrome (no eyebrow, no body text). The cover IS the hook.
-- **Content slides (slides 2..N-1)**: each carries ONE point. Format: small running head + headline (24–48px) + brief body (1–3 sentences). Numbered ordinal in marginalia. Slides build on each other.
+- **Content slides (slides 2..N-1)**: each carries ONE point. Format: small running head + headline (24–48px) + brief body (1–3 sentences). No ordinal unless the points are steps in order. Slides build on each other.
 - **Closing (slide N)**: the action — read the full piece, subscribe, follow, etc. Either chrome-led with explicit CTA OR inverse-text with the CTA carved as the dominant element.
 
 ### 6. Verify
@@ -169,7 +169,8 @@ Variation choices:
 - [ ] Closing slide has clear action / next step
 - [ ] Slide folios (01/05, 02/05, etc.) on every slide for orientation
 - [ ] **Read `../../design-anti-patterns.md` and verify the artifact violates none of its rules.** Pay special attention to sections 2 (no italics-emphasis OR single-word color emphasis), 4 (architecture must reach inner blocks; no top-metadata-row eyebrow disguise), 5 (no editorial-cosplay markers unless brand-earned), and 7 (cross-artifact rules)
-- [ ] Type-accent (one word in `--color-accent`) appears AT MOST once across the whole carousel — typically on the cover or closing
+- [ ] No single word set in `--color-accent` (anti-patterns §2)
+- [ ] No ordinals on content slides unless the points happen in order; the folio already gives position
 - [ ] Companion text drafted (LinkedIn post or IG caption) accompanies the file in an HTML comment
 
 > Carousel artifact at `./design/<brand-slug>/artifacts/carousel-YYYY-MM-DD-<slug>.html`.
