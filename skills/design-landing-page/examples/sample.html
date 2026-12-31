@@ -40,8 +40,8 @@ body {
   Page: landing for "The AX Shift" article + Working Notes series
 
   Hero archetype: headline-led (NOT chrome-led — explicitly avoiding the AI-default template)
-  Features: 3 numbered text blocks, NO icons-in-circles, NO cards-with-shadows
-  CTA: btn-arrow (text + arrow), NOT a filled blue button
+  Features: 3 text blocks, NO numbers, NO icons-in-circles, NO cards-with-shadows
+  CTA: cta-link (underlined text, no arrow), NOT a filled blue button
 */
 
 .container { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
@@ -118,12 +118,6 @@ body {
   grid-template-columns: repeat(3, 1fr);
   gap: 64px;
 }
-.feature__num {
-  font-family: var(--type-mono); font-size: 12px;
-  letter-spacing: 0.06em; color: var(--color-ink-3);
-  margin: 0 0 20px;
-}
-.feature__num .pos { color: var(--color-ink); }
 .feature h3 {
   font-family: var(--type-display); font-weight: 500;
   font-size: 28px; line-height: 1.18; letter-spacing: -0.012em;
@@ -163,7 +157,7 @@ body {
   margin: 0 0 32px;
   max-width: 24ch;
 }
-.btn-arrow {
+.cta-link {
   display: inline; font-size: 19px; font-weight: 400;
   color: var(--color-accent);
   text-decoration: underline;
@@ -171,8 +165,7 @@ body {
   text-decoration-thickness: 1px;
   text-underline-offset: 6px;
 }
-.btn-arrow::after { content: ' →'; font-family: var(--type-mono); font-size: 0.85em; }
-.btn-arrow:hover { color: var(--color-accent-hover); text-decoration-color: var(--color-accent-hover); }
+.cta-link:hover { color: var(--color-accent-hover); text-decoration-color: var(--color-accent-hover); }
 
 /* Footer */
 .site-foot {
@@ -215,7 +208,7 @@ body {
       <p class="eyebrow"><span class="sigil">§</span> 01 / Field Note · 2026.04.27</p>
       <h1>You're still designing for <em>yourself</em>.</h1>
       <p class="dek">Software interfaces went UX → DX → AX. The primary consumer of your specs, configs, project notes, and documentation is now an AI agent operating autonomously between sessions. The drift you've been blaming on prompts is somewhere you haven't looked yet.</p>
-      <a class="btn-arrow" href="#read">Read the piece</a>
+      <a class="cta-link" href="#read">Read the piece</a>
     </div>
   </section>
 
@@ -227,17 +220,14 @@ body {
       </div>
       <div class="features__grid">
         <div class="feature">
-          <p class="feature__num"><span class="pos">01</span> / The pattern</p>
           <h3>UX → DX → AX.</h3>
           <p>Each shift redesigned the same surfaces around a different reader. The latest reader is an agent operating autonomously between sessions, filling ambiguity with the most statistically probable answer.</p>
         </div>
         <div class="feature">
-          <p class="feature__num"><span class="pos">02</span> / The symptom</p>
           <h3>When sessions drift, the prompt is rarely the problem.</h3>
           <p>I refined prompts for six months. The corrections list looked nearly identical to month two. The drift was coming from the specs and project notes — everything the agent reads to infer intent.</p>
         </div>
         <div class="feature">
-          <p class="feature__num"><span class="pos">03</span> / The fix</p>
           <h3>Write for the agent reading it cold.</h3>
           <p>Stop assuming continuity that doesn't exist. Inference at the edges of the session is exactly what causes the drift.</p>
         </div>
@@ -250,7 +240,7 @@ body {
       <p class="label"><span class="sigil">§</span> Read</p>
       <div>
         <h2>The drift was somewhere I hadn't looked yet.</h2>
-        <a class="btn-arrow" href="https://shane.logsdon.io/articles/technical-deep-dives/the-ax-shift">Read the original piece</a>
+        <a class="cta-link" href="https://shane.logsdon.io/articles/technical-deep-dives/the-ax-shift">Read the original piece</a>
       </div>
     </div>
   </section>

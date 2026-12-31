@@ -60,9 +60,9 @@ The hero section carries the page's identity. Pick ONE:
 - `pattern-led` — typographic pattern fills hero; headline is the punctum. Risky for landing pages — may confuse first-time visitors. Use only if the brand has earned it.
 - `chrome-led` — eyebrow + headline + dek + CTA-row — the AI-editorial default. **Last resort.** If you reach for this, ask why.
 
-Feature blocks always use a CONSISTENT layout (3-column grid OR vertical stack) — the variation lever is on the hero only. Feature blocks don't get cards-with-icons-in-circles.
+Feature blocks always use a CONSISTENT layout (3-column grid OR vertical stack) — the variation lever is on the hero only. Feature blocks don't get cards-with-icons-in-circles, and they don't get numbers or a label above the name. If the three points are steps that happen in order, use an `<ol>` and let the numbers mean something.
 
-CTA section uses the brand's accent color ONLY on the action — never on a button background. The CTA is a `.btn-arrow` (text + arrow), not a filled button.
+CTA section uses the brand's accent color ONLY on the action — never on a button background. The CTA is a `.cta-link` (underlined text, no arrow), not a filled button. Add an arrow only if the brand's `DESIGN.md` or `DESIGN-PLAN.md` asks for one by name.
 
 ### 4. Generate the HTML
 
@@ -130,7 +130,7 @@ body {
   margin: 32px 0 48px;
 }
 
-/* === Feature blocks — consistent grid, NO icons-in-circles === */
+/* === Feature blocks — consistent grid, NO icons-in-circles, NO numbers === */
 .features {
   padding: 96px 0;
   border-top: 1px solid var(--color-rule);
@@ -151,15 +151,8 @@ body {
   gap: 48px;
 }
 .feature {
-  /* No card. No icon. No circle. Just a numbered text block. */
+  /* No card. No icon. No circle. No number. Just a name and a description. */
 }
-.feature__num {
-  font-family: var(--type-mono-family);
-  font-size: 12px; letter-spacing: 0.06em;
-  color: var(--color-ink-3);
-  margin-bottom: 16px;
-}
-.feature__num .pos { color: var(--color-ink); }
 .feature h3 {
   font-family: var(--type-display-family);
   font-weight: 500;
@@ -189,14 +182,13 @@ body {
   margin: 0 0 32px;
   max-width: 24ch;
 }
-.btn-arrow {
+.cta-link {
   display: inline; font-size: 19px; color: var(--color-ink);
   text-decoration: underline; text-decoration-color: var(--color-rule); text-decoration-thickness: 1px;
   text-underline-offset: 5px;
 }
-.btn-arrow::after { content: ' →'; font-family: var(--type-mono-family); font-size: 0.85em; }
-.btn-arrow:hover { text-decoration-color: var(--color-ink); }
-.btn-arrow--accent { color: var(--color-accent); text-decoration-color: var(--color-accent-hover); }
+.cta-link:hover { text-decoration-color: var(--color-ink); }
+.cta-link--accent { color: var(--color-accent); text-decoration-color: var(--color-accent-hover); }
 
 /* === Footer === */
 .site-foot {
@@ -237,7 +229,7 @@ body {
     <div class="container">
       <h1>[hero claim, with optional <span class="accent">[one word]</span> in accent]</h1>
       <p class="dek">[supporting dek — 1-2 sentences]</p>
-      <a class="btn-arrow btn-arrow--accent" href="[CTA destination]">[primary CTA text]</a>
+      <a class="cta-link cta-link--accent" href="[CTA destination]">[primary CTA text]</a>
     </div>
   </section>
 
@@ -249,17 +241,14 @@ body {
       </div>
       <div class="features__grid">
         <div class="feature">
-          <p class="feature__num"><span class="pos">01</span> · [feature short label]</p>
           <h3>[feature 1 name]</h3>
           <p>[feature 1 description]</p>
         </div>
         <div class="feature">
-          <p class="feature__num"><span class="pos">02</span> · [feature short label]</p>
           <h3>[feature 2 name]</h3>
           <p>[feature 2 description]</p>
         </div>
         <div class="feature">
-          <p class="feature__num"><span class="pos">03</span> · [feature short label]</p>
           <h3>[feature 3 name]</h3>
           <p>[feature 3 description]</p>
         </div>
@@ -271,7 +260,7 @@ body {
   <section class="cta">
     <div class="container">
       <h2>[secondary CTA framing — invitation, sentence-case ending in period]</h2>
-      <a class="btn-arrow btn-arrow--accent" href="[CTA destination]">[primary CTA text]</a>
+      <a class="cta-link cta-link--accent" href="[CTA destination]">[primary CTA text]</a>
     </div>
   </section>
 </main>
@@ -291,8 +280,8 @@ body {
 
 - [ ] Page renders at 1440px AND at 375px (mobile) without horizontal scroll
 - [ ] Hero archetype documented — NOT `chrome-led` unless explicitly justified
-- [ ] Feature blocks have NO icons-in-circles, NO cards-with-shadows, NO centered-template layouts — just numbered text blocks
-- [ ] CTA is `.btn-arrow` (text link with arrow) — NOT a filled blue button
+- [ ] Feature blocks have NO icons-in-circles, NO cards-with-shadows, NO centered-template layouts — just a name and a description, with no number or label above
+- [ ] CTA is `.cta-link` (underlined text link, no arrow unless the brand file asks for one) — NOT a filled blue button
 - [ ] `.accent` color used on AT MOST one word in the hero headline
 - [ ] **Read `../../design-anti-patterns.md` and verify the page violates none of its rules.** Pay special attention to sections 1 (no orbs, no gradients, no isometric illustrations, no stock photo cliches), 2 (no italics-emphasis OR single-word color emphasis as default), 4 (architecture must reach inner blocks; no center-aligned hero with template), and 6 (no marketing-phrase clichés — "single pane of glass", "digital transformation", "next-generation")
 - [ ] No animation on scroll (no fade-ins, no parallax, no slide-up)
@@ -336,7 +325,7 @@ Governed by three shared canonical references — read them, do not restate them
 - **Deliverable HTML, not a screenshot artifact.** No `.canvas` div. The page IS the deliverable.
 - **CSS-only responsive.** No JavaScript for layout. The page works with JS disabled.
 - **Hero archetype must NOT default to `chrome-led`.** That's the AI-editorial template — pick a different archetype unless the brand specifically requires it.
-- **Feature blocks have no icons.** Numbered text blocks only. Icons-in-circles are the SaaS-template tell this skill exists to avoid.
-- **CTA is text + arrow.** No filled buttons. The brand uses `.btn-arrow`; this skill respects that.
+- **Feature blocks have no icons.** No numbers either, unless the blocks are real steps in order. Icons-in-circles are the SaaS-template tell this skill exists to avoid.
+- **CTA is an underlined text link.** No filled buttons, and no arrow unless the brand file asks for one. The label names the action, so it does not need a pointer.
 - **Token-pure.** Every visual value via `var(--*)` from tokens.css. Only literal values: `1px` for hairlines.
 - **Anti-pattern compliance.** This skill defers to three shared canonical references: `../../design-anti-patterns.md` (the hard floor — wins every conflict), `../../design-principles.md` (the craft floor), and `../../design-variation-sop.md` (direction roster + offer-3 procedure). The anti-patterns file is the canonical anti-tell list. Landing pages are the highest-risk format for AI-default tells; verify carefully.
