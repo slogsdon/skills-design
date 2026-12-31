@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.4.0 — 2026-12-29
+
+**Added `unslop-ui`** — reviews and fixes app screens that read as
+AI-generated: 50 rules, a ripgrep source scan, and a critique that always runs
+twice. The existing skills cover brand and social artifacts; none covered
+product UI such as forms, lists, modals and loading states.
+
+It reads `design-anti-patterns.md` as the hard floor. That file allows a thin
+left rule on callouts, and the new skill keeps that: its ban on colored left
+borders applies to rows, cards and list items only.
+
+The rules come from @gkurttech's "How to unslop your UI", parts 1 to 5.
+
 ## 0.3.0 — 2026-08-04
 
 **Added `figure-audit`** — decides whether an article should get a figure at
